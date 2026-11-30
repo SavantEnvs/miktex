@@ -1,0 +1,13 @@
+project: savantenvs/miktex
+target: miktex-tex4ht
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/miktex-tex4ht/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/sandbox/miktex/bin/linux-x86_64/miktex-tex4ht -e/dev/null @@
+    filepath: /tmp/input.dvi
+    timeout: 10
+    env:
+      HOME: /tmp
+      MIKTEX_CORE_LASTUSERMAINTENANCE: '1'
+      MFUZZ_COMPAT_LEVEL: '1'

@@ -1,0 +1,13 @@
+project: savantenvs/miktex
+target: miktex-dvips
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/miktex-dvips/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/sandbox/miktex/bin/linux-x86_64/miktex-dvips -q -o - @@
+    cwd: /mayhem/mayhem/build/dvips-headers
+    timeout: 10
+    env:
+      HOME: /tmp
+      MIKTEX_CORE_LASTUSERMAINTENANCE: '1'
+      MFUZZ_COMPAT_LEVEL: '1'

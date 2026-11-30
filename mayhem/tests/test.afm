@@ -1,0 +1,21 @@
+StartFontMetrics 2.0
+FontName Test-Regular
+FullName Test Regular
+FamilyName Test
+EncodingScheme AdobeStandardEncoding
+ItalicAngle 0
+IsFixedPitch false
+FontBBox -50 -200 1000 900
+CapHeight 700
+XHeight 450
+StartCharMetrics 3
+C 97 ; WX 500 ; N a ; B 30 -10 470 460 ; L i fi ;
+C 102 ; WX 300 ; N f ; B 20 0 330 700 ;
+C 105 ; WX 280 ; N i ; B 40 0 240 680 ;
+EndCharMetrics
+StartKernData
+StartKernPairs 1
+KPX f a -20
+EndKernPairs
+EndKernData
+EndFontMetrics

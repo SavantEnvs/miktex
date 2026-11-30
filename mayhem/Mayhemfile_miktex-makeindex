@@ -1,0 +1,12 @@
+project: savantenvs/miktex
+target: miktex-makeindex
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/miktex-makeindex/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/sandbox/miktex/bin/linux-x86_64/miktex-makeindex -q -o out.ind -t out.ilg @@
+    timeout: 10
+    env:
+      HOME: /tmp
+      MIKTEX_CORE_LASTUSERMAINTENANCE: '1'
+      MFUZZ_COMPAT_LEVEL: '1'

@@ -1,0 +1,12 @@
+project: savantenvs/miktex
+target: miktex-ttf2tfm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/miktex-ttf2tfm/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/sandbox/miktex/bin/linux-x86_64/miktex-ttf2tfm @@ out
+    timeout: 10
+    env:
+      HOME: /tmp
+      MIKTEX_CORE_LASTUSERMAINTENANCE: '1'
+      MFUZZ_COMPAT_LEVEL: '1'

@@ -1,0 +1,6 @@
+\catcode`\{=1 \catcode`\}=2 \catcode`\#=6 \catcode`\^=7
+\count1=6 \multiply\count1 by 7 \message{R=\the\count1}
+\def\twice#1{#1#1}\message{\twice{ab}}
+\setbox0\hbox{\kern 3pt\vrule width 2pt}\message{W=\the\wd0}
+\uppercase{\message{up}}\message{\romannumeral 1984}
+\end

@@ -1,0 +1,18 @@
+\begin{theindex}
+
+  \item alpha, 1
+    \subitem \emph{sub}, 3
+
+  \indexspace
+
+  \item beta, \textbf{2}
+
+  \indexspace
+
+  \item delta, \see{alpha}{9}
+
+  \indexspace
+
+  \item gamma, 4--7
+
+\end{theindex}
